@@ -22,7 +22,7 @@ public class ArchitectChat : MonoBehaviour
     public string offlineMessage = "ARCHITECT: NO SIGNAL";
 
     bool isOpen = false;        // is the chat window open right now?
-    bool isAvailable = false;   // is the Architect switched on?
+    public bool isAvailable = false;   // is the Architect switched on?
     bool clearInput = false;    // used to remove the "t" typed when opening
 
     void Start()
